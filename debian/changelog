@@ -1,3 +1,10 @@
+stsbl-iserv-config-ipv6 (26.11.16.1) UNRELEASED; urgency=medium
+
+  * Fix the dhcpcd boot ordering cycle while retaining startup after ifupdown
+    and before the network is considered online.
+
+ -- Felix Jacobi <Felix@jacobi-hamburg.net>  Mon, 16 Nov 2026 23:30:00 +0100
+
 stsbl-iserv-config-ipv6 (26.10.29.1) stable; urgency=medium
 
   * Reload systemd after installing, upgrading or removing the dhcpcd drop-in.
