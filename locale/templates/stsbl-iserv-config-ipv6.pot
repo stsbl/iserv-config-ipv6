@@ -22,6 +22,17 @@ msgstr ""
 
 #: config/11net6
 msgid ""
+"Publish the current external IPv6 addresses as AAAA records for the server "
+"hostname using Regdns. Enable this explicitly if this server should manage "
+"those records."
+msgstr ""
+
+#: config/11net6
+msgid ""
 "The network interfaces of the server which are connected to the LAN. This "
 "setting will used to configure the IPv6 firewall properly."
+msgstr ""
+
+#: config/11net6
+msgid "Update the server hostname IPv6 DNS record automatically"
 msgstr ""

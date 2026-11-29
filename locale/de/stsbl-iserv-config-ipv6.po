@@ -1,5 +1,10 @@
 msgid ""
 msgstr ""
+"Project-Id-Version: stsbl-iserv-config-ipv6\n"
+"PO-Revision-Date: 2026-11-29 17:42+0100\n"
+"Last-Translator: Felix Jacobi <Felix@jacobi-hamburg.net>\n"
+"Language-Team: German\n"
+"Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -15,9 +20,23 @@ msgstr "Netzwerk"
 
 #: config/11net6
 msgid ""
+"Publish the current external IPv6 addresses as AAAA records for the server "
+"hostname using Regdns. Enable this explicitly if this server should manage "
+"those records."
+msgstr ""
+"Die aktuellen externen IPv6-Adressen über Regdns als AAAA-Einträge für den "
+"Servernamen veröffentlichen. Aktivieren Sie diese Option ausdrücklich, wenn "
+"dieser Server diese Einträge verwalten soll."
+
+#: config/11net6
+msgid ""
 "The network interfaces of the server which are connected to the LAN. This "
 "setting will used to configure the IPv6 firewall properly."
 msgstr ""
 "Die Netzwerkschnittstellen des Servers, welche mit dem LAN verbunden sind. "
 "Diese Einstellung wird benutzt, um die IPv6-Firewall korrekt zu "
 "konfigurieren."
+
+#: config/11net6
+msgid "Update the server hostname IPv6 DNS record automatically"
+msgstr "IPv6-DNS-Eintrag des Servernamens automatisch aktualisieren"
