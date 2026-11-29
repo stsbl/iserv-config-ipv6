@@ -3,7 +3,7 @@ stsbl-iserv-config-ipv6 (26.11.29.3) unstable; urgency=medium
   * Add German translations for the new DNS configuration setting.
   * Require explicit UpdateIPv6DNS opt-in for hostname DNS hooks and updates.
 
- -- Felix Jacobi <Felix@jacobi-hamburg.net>  Sun, 29 Nov 2026 17:39:59 +0100
+ -- Felix Jacobi <Felix@jacobi-hamburg.net>  Sun, 29 Nov 2026 17:45:48 +0100
 
 stsbl-iserv-config-ipv6 (26.11.29.2) unstable; urgency=medium
 
