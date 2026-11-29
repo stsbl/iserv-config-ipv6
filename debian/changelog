@@ -1,8 +1,8 @@
-stsbl-iserv-config-ipv6 (26.11.29.3) UNRELEASED; urgency=medium
+stsbl-iserv-config-ipv6 (26.11.29.3) unstable; urgency=medium
 
   * Require explicit UpdateIPv6DNS opt-in for hostname DNS hooks and updates.
 
- -- Felix Jacobi <Felix@jacobi-hamburg.net>  Sun, 29 Nov 2026 17:15:00 +0100
+ -- Felix Jacobi <Felix@jacobi-hamburg.net>  Sun, 29 Nov 2026 17:39:59 +0100
 
 stsbl-iserv-config-ipv6 (26.11.29.2) unstable; urgency=medium
 
