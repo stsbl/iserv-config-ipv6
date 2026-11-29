@@ -2,6 +2,9 @@
 set -e
 set -o pipefail
 
+. /usr/lib/iserv/cfg
+[ "$UpdateIPv6DNS" = 1 ] || exit 0
+
 exec 2> >(grep -vE "^dig: couldn't get address for 'ns.iserv.eu': failure$")
 
 run_regdns()

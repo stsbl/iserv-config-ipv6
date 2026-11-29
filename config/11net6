@@ -6,3 +6,10 @@ type            array
 default         ()
 readonly        true
 
+UpdateIPv6DNS:
+name            Update the server hostname IPv6 DNS record automatically
+description     Publish the current external IPv6 addresses as AAAA records for the server hostname using Regdns. Enable this explicitly if this server should manage those records.
+group           Network
+type            bool
+default         false
+

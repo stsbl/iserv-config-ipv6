@@ -49,5 +49,8 @@ if iservpkginstalled iserv-server-php; then
   ipv6_requires php-fpm.service 30ipv6-support-lan
 fi
 if ! iservpkginstalled iserv-portal && iservpkginstalled iserv-regdns; then
-  ipv6_always @ipv6dns ipv6dnsupd
+  . /usr/lib/iserv/cfg
+  if [ "$UpdateIPv6DNS" = 1 ]; then
+    ipv6_always @ipv6dns ipv6dnsupd
+  fi
 fi
